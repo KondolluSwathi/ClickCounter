@@ -1,0 +1,46 @@
+.click-counter-container {
+  background-color: #f1f5f8;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Roboto';
+  padding-left: 100px;
+  padding-right: 100px;
+  align-items: center;
+}
+
+.heading {
+  color: #2d3a35;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 15px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.description {
+  color: #2d3a35;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.count {
+  color: #c20a72;
+  font-weight: 700;
+ 
+}
+
+.button {
+  background-color: #007bff;
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  padding: 10px;
+  width: 120px;
+  height: 45px;
+  border-radius: 8px;
+}
